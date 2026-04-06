@@ -1,0 +1,39 @@
+<div class="rooms-container">
+
+  <h2>🏨 Room Management</h2>
+
+  <!-- Add Room Form -->
+  <div class="form-card">
+
+    <h3>Add New Room</h3>
+
+    <div class="form-group">
+      <input placeholder="Room Number" [(ngModel)]="newRoom.roomNumber">
+      <input placeholder="Type (Deluxe, AC...)" [(ngModel)]="newRoom.type">
+      <input placeholder="Price" [(ngModel)]="newRoom.price">
+      <button (click)="addRoom()">Add Room</button>
+    </div>
+
+  </div>
+
+  <!-- Room List -->
+  <div class="room-grid">
+
+    <div class="room-card" *ngFor="let room of rooms">
+
+      <div class="room-header">
+        <h3>Room {{room.roomNumber}}</h3>
+        <span class="badge">{{room.type}}</span>
+      </div>
+
+      <p class="price">₹{{room.price}}</p>
+
+      <button class="delete-btn" (click)="deleteRoom(room._id)">
+        Delete
+      </button>
+
+    </div>
+
+  </div>
+
+</div>

@@ -1,0 +1,37 @@
+<div class="layout">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+
+    <h2 class="logo">🏨 Hotel</h2>
+
+    <nav>
+      <a routerLink="/" routerLinkActive="active">
+        <span>📊</span> Dashboard
+      </a>
+
+      <a routerLink="/rooms" routerLinkActive="active">
+        <span>🛏️</span> Rooms
+      </a>
+
+      <a (click)="logout()" class="logout">
+        <span>🚪</span> Logout
+      </a>
+    </nav>
+
+  </div>
+
+  <!-- Main -->
+  <div class="main">
+
+    <div class="navbar">
+      <h3>Hotel Admin Panel</h3>
+    </div>
+
+    <div class="content">
+      <router-outlet></router-outlet>
+    </div>
+
+  </div>
+
+</div>
